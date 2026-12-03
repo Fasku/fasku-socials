@@ -34,7 +34,7 @@ const skins = [
     id: '4',
     name: 'fubuki kdoge 2.0',
     downloadUrl:
-      'https://drive.google.com/drive/folders/1d2Pox_6FJluLkk9vcgEMJ-Ro29Jbt_BF',
+      'https://drive.google.com/file/d/1JngFGql59GKIiUB7gqxnOC9evrUTTE1w/view',
     images: [skin42, skin41],
   },
   {
