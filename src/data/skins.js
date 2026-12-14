@@ -44,6 +44,15 @@ const skins = [
       'https://skins.osuck.net/skins/485?tab=downloads',
     images: ['https://skins.osuck.net/images/screenshots/e75a9c527198ea46cb5baf6648e11b23.webp'],
   },
+    {
+    id: '6',
+    name: '-Usada Pekora-',
+    downloadUrl:
+      'https://drive.google.com/file/d/17ZYcR6dl3iM7teZNh5p-VaL7MVTdpxOB/view?usp=sharing',
+    images: [],
+  },
 ];
+
+
 
 export default skins;
